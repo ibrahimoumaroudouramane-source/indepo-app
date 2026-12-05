@@ -1,0 +1,39 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+
+    /* Bundler mode */
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+    "jsx": "react-jsx",
+
+    /* Path aliases are resolved relative to this config file. */
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+
+    /* Linting */
+    "strict": true,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "noFallthroughCasesInSwitch": true
+  },
+  "include": ["src"]
+}
+
+
+
+
+/*VITE_FIREBASE_API_KEY=AIzaSyDQNAxeziXqoPEiDGbN_yK3IsdFe-r2XeE
+VITE_FIREBASE_AUTH_DOMAIN=indepo-app.firebaseapp.com
+VITE_FIREBASE_PROJECT_ID=indepo-app
+VITE_FIREBASE_STORAGE_BUCKET=indepo-app.firebasestorage.app
+VITE_FIREBASE_MESSAGING_SENDER_ID=61251967341
+VITE_FIREBASE_APP_ID=1:61251967341:web:457c65f44d8511bd7e6264*/
